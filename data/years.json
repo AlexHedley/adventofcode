@@ -1,6 +1,22 @@
 {
     "years": [
         {
+            "id": 12,
+            "name": "2026",
+            "startDate": "2026-12-01",
+            "endDate": "2026-12-12",
+            "description": "",
+            "site": "https://AlexHedley.github.io/adventofcode2026",
+            "code": "https://github.com/AlexHedley/adventofcode2026",
+            "aoc_site": "https://adventofcode.com/2026",
+            "image": "images/2026.svg",
+            "stars": {
+                "silver": 0,
+                "gold": 0
+            },
+            "supporter": true
+        },
+        {
             "id": 11,
             "name": "2025",
             "startDate": "2025-12-01",
